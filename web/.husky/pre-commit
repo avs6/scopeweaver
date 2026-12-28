@@ -1,1 +1,2 @@
+python .security/guard.py staged || exit 1
 cd web && exec node .husky/check-staged.mjs
